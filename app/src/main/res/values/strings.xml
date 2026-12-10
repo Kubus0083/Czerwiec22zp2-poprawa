@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Zapisy na Kursy</string>
+    <string name="app_subtitle">System rejestracji i generowania wejściówek PDF</string>
+    <string name="course_count_format">Liczba kursów: %1$d</string>
+    <string name="courses_list_title">Lista dostępnych kursów</string>
+    <string name="form_title">Formularz zapisu</string>
+    <string name="full_name_label">Imię i nazwisko:</string>
+    <string name="full_name_hint">Wpisz imię i nazwisko</string>
+    <string name="course_number_label">Numer kursu:</string>
+    <string name="course_number_hint">Wprowadź numer kursu (np. 1)</string>
+    <string name="btn_save">Zapisz do kursu</string>
+    <string name="invalid_course_number">Nieprawidłowy numer kursu</string>
+    <string name="error_empty_name">Proszę podać imię i nazwisko</string>
+    <string name="error_empty_number">Proszę podać numer kursu</string>
+    <string name="pdf_generated_success">Wygenerowano wejściówkę w formacie PDF!</string>
+    <string name="btn_open_pdf">Otwórz wejściówkę (PDF)</string>
+    <string name="enrollment_success_title">Pomyślnie zapisano na kurs!</string>
+    <string name="result_name_format">Uczestnik: %1$s</string>
+    <string name="result_course_format">Wybrany kurs (%1$d): %2$s</string>
+    <string name="result_pdf_status_format">Wygenerowano plik PDF:\n%1$s</string>
+    <string name="result_pdf_error">Nie udało się wygenerować pliku PDF.</string>
+</resources>
